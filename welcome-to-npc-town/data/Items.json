@@ -1,0 +1,4 @@
+[
+null,
+{"id":1,"animationId":0,"consumable":false,"damage":{"critical":false,"elementId":0,"formula":"0","type":0,"variance":20},"description":"Viên đá có thể đi lại giữa thế giới thực và thế giới ảo ảnh.\nĐược ông thần cho.","effects":[{"code":44,"dataId":22,"value1":1,"value2":0}],"hitType":0,"iconIndex":307,"itypeId":1,"name":"Đá dịch chuyển","note":"","occasion":0,"price":0,"repeats":1,"scope":0,"speed":0,"successRate":100,"tpGain":0}
+]
